@@ -1,0 +1,13 @@
+
+# Raspberry Pi GPIO pin configuration (BCM numbering)
+
+LEFT_PWM = 17
+LEFT_DIR = 27
+
+RIGHT_PWM = 22
+RIGHT_DIR = 23
+
+WEEDING_RELAY = 24
+SPRAYING_RELAY = 25
+
+MOTOR_FREQUENCY = 1000
