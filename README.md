@@ -1,70 +1,160 @@
-
 # Solar-Powered Multi-Terrain Weeder Sprayer
 
 ## Problem Statement
 
-Agricultural operations such as weed removal and crop spraying require considerable manual labour, time and physical effort. In many farming areas, farmers face difficulties in carrying out these activities efficiently because of labour shortages and the increasing cost of agricultural operations. Manual weeding is time-consuming, while conventional spraying methods may expose operators to chemicals and result in uneven application.
+Agricultural operations such as weed removal and crop spraying require considerable manual labour, time and physical effort. Labour shortages and increasing operational costs make these activities challenging for small and marginal farmers.
 
-Small and marginal farmers need an affordable and easy-to-operate system that can support multiple field operations. Therefore, this project proposes an integrated agricultural robot that combines field mobility, mechanical weed removal and precision spraying in a single platform.
+Manual weeding is time-consuming, while conventional spraying methods may expose operators to chemicals and result in uneven application.
 
-## Description
+To address these challenges, this project proposes an affordable and easy-to-operate semi-automated agricultural robot that integrates field mobility, mechanical weed removal and precision spraying into a single platform.
 
-The Solar-Powered Multi-Terrain Weeder Sprayer is a proposed semi-automated agricultural robot designed to integrate three major functions: field navigation and mobility, mechanical weed removal, and precision spraying.
+## Project Description
 
-The robot uses a four-wheel drive arrangement with geared DC motors to move across the field. A motor-driven mechanical weeding mechanism is designed to remove weeds, while a liquid tank, pump, pipes and spray nozzles form the spraying unit.
+The **Solar-Powered Multi-Terrain Weeder Sprayer** is a proposed semi-automated agricultural robot designed to perform three major operations:
 
-A Raspberry Pi 4 Model B is selected as the central controller for coordinating the system. The operator will be able to control the robot and its functional units through a wireless control interface. A solar panel and rechargeable battery are proposed as a supplementary power arrangement.
+1. Field Navigation and Mobility System
+2. Mechanical Weeding System
+3. Precision Spraying System
 
-All three functional modules are intended to operate on a common chassis as one integrated agricultural robot. The design and prototype will be developed and tested in stages.
+The robot uses a four-wheel-drive arrangement powered by geared DC motors to move across agricultural fields. A motor-driven rotary mechanism is designed for mechanical weed removal. The spraying unit consists of a liquid tank, pump, pipes and spray nozzles.
+
+A Raspberry Pi 4 Model B (4 GB) is selected as the central controller to coordinate the robot's functions. Wireless control is proposed to allow the operator to control movement and select different operations.
+
+A solar panel and rechargeable battery are proposed as a supplementary power arrangement.
+
+All three functional modules are designed to operate on a common chassis as an integrated agricultural robot. The design, development and prototype testing will be carried out in stages.
 
 ## Key Features
 
-- Four-wheel drive mobility system for movement across agricultural fields.
+- Four-wheel-drive mobility system for agricultural field movement.
 - Motor-driven mechanical weed removal mechanism.
-- Precision spraying arrangement using a tank, pump, pipes and nozzles.
+- Spraying arrangement using a liquid tank, pump, pipes and nozzles.
 - Centralized control using Raspberry Pi 4 Model B.
 - Wireless operator control for movement and operation selection.
 - Solar-assisted battery charging and power supply arrangement.
-- Integrated design combining mobility, mechanical weeding and spraying on a common chassis.
-- Modular arrangement to support maintenance and future improvements.
+- Integrated design combining mobility, mechanical weeding and spraying.
+- Modular construction to support maintenance and future improvements.
 
 ## Technologies Used
 
-- **Programming Language:** Python.
-- **Controller:** Raspberry Pi 4 Model B (4 GB).
-- **Operating System:** Raspberry Pi OS.
-- **Camera Interface:** Raspberry Pi Camera Module 3 with Picamera2.
-- **Hardware Control:** Raspberry Pi GPIO control library.
-- **Communication:** Wireless control.
-- **Power System:** Solar panel, charge controller and rechargeable battery.
-- **Mobility System:** 12 V geared DC motors and motor driver.
-- **Weeding System:** Motor-driven rotary weed-removal mechanism.
-- **Spraying System:** 12 V diaphragm pump, liquid tank and spray nozzles.
+| Category | Technology / Component |
+|---|---|
+| Programming Language | Python |
+| Controller | Raspberry Pi 4 Model B (4 GB) |
+| Operating System | Raspberry Pi OS |
+| Camera Interface | Raspberry Pi Camera Module 3 |
+| Camera Software | Picamera2 |
+| Hardware Control | Raspberry Pi GPIO Library |
+| Communication | Wireless Control |
+| Power System | Solar Panel, Charge Controller and Rechargeable Battery |
+| Mobility System | 12 V Geared DC Motors and Motor Driver |
+| Weeding System | Motor-Driven Rotary Weed-Removal Mechanism |
+| Spraying System | 12 V Diaphragm Pump, Liquid Tank and Spray Nozzles |
 
-*Note: The above technologies and components describe the proposed design. Final component specifications and implementation will be confirmed during development and testing.*
+*Note: The above components and technologies represent the selected or proposed design. Final specifications and implementation will be confirmed during development and testing.*
 
 ## Tools Used
 
-- SolidWorks – 3D modelling and mechanical design.
-- Visual Studio Code – Python programming.
-- Raspberry Pi Imager – Raspberry Pi operating system setup.
-- Git and GitHub – Version control and project documentation.
-- Microsoft Word – Project report preparation.
-- Electrical testing tools – Preliminary circuit and hardware testing.
+- **SolidWorks** – 3D modelling and mechanical design.
+- **Visual Studio Code** – Python programming.
+- **Raspberry Pi Imager** – Raspberry Pi operating system installation.
+- **Git and GitHub** – Version control and project documentation.
+- **Microsoft Word** – Project report preparation.
+- **Electrical Testing Tools** – Hardware and circuit testing.
 
-## Team Members
+## Team Members and Responsibilities
 
-| Name | Roll Number | Assigned Role |
+| Name | Roll Number | Responsibility |
 |---|---|---|
-| Koushika K | 7376252AG113 | Team Lead, System Integration and Project Documentation |
-| Meiyazhagan D | 7376252AG116 | Mobility System Design and Development |
-| Krithika N S | 7376252AG115 | Mechanical Weeding Support and Prototype Testing |
-| Kaarthiyaynee B U | 7376252AG108 | Mechanical Weeding Mechanism Design |
-| Ranjithkumar P | 7376252AG118 | Electrical Power Distribution and Mobility Support |
-| Sam Kirubakaran J | 7376252AG121 | Spraying System Design and Controller Integration |
+| Koushika K | 7376252AG113 | Team Leader and System Coordination |
+| Meiyazhagan D | 7376252AG116 | Hardware and Electronics |
+| Kaarthiyaynee B U | 7376252AG108 | Mechanical Weeding Design |
+| Krithika N S | 7376252AG115 | Spraying System Design |
+| Ranjithkumar P | 7376252AG118 | Mobility System Design |
+| Sam Kirubakaran J | 7376252AG121 | Software Development and System Integration |
+
+### Responsibility Details
+
+- **Koushika K – Team Leader and System Coordination:** Coordinates team activities, monitors project progress, supports communication between modules and manages overall project documentation.
+- **Meiyazhagan D – Hardware and Electronics:** Identifies and plans the hardware and electronic components required for the robot.
+- **Kaarthiyaynee B U – Mechanical Weeding Design:** Develops the mechanical weeding mechanism and its design.
+- **Krithika N S – Spraying System Design:** Designs the spraying unit, including the tank, pump, pipes and nozzles.
+- **Ranjithkumar P – Mobility System Design:** Plans the four-wheel-drive arrangement, motor placement and robot mobility design.
+- **Sam Kirubakaran J – Software Development and System Integration:** Plans the software structure, controller programming and integration of the robot's functional modules.
+
+*Note: These are the team's assigned areas of responsibility. Actual completed contributions and supporting evidence should be added as the project progresses.*
+
+## Project Modules
+
+### 1. Field Navigation and Mobility System
+Responsible for the robot's movement across agricultural fields using a four-wheel-drive arrangement and geared DC motors.
+
+### 2. Mechanical Weeding System
+Designed to remove unwanted weeds using a motor-driven rotary mechanism.
+
+### 3. Precision Spraying System
+Designed to distribute liquid through a tank, pump, pipes and spray nozzles.
+
+## Repository Structure
+
+```text
+Solar-Powered-Multi-Terrain-Weeder-Sprayer/
+│
+├── README.md
+│
+├── Documentation/
+│   ├── Project_Report.pdf
+│   ├── Problem_Statement.pdf
+│   └── Project_Overview.pdf
+│
+├── CAD_Design/
+│   ├── Overall_Robot_Design
+│   ├── Mobility_System
+│   ├── Weeding_Mechanism
+│   └── Spraying_System
+│
+└── Code/
+    ├── main.py
+    ├── config.py
+    ├── mobility.py
+    ├── weeding.py
+    └── spraying.py
+```
+
+*The above structure is suggested for organizing project files. Actual files will be added as they become available.*
 
 ## How to Run
 
-To be added.
+**To be updated after software development and hardware integration.**
 
-The project is currently in the design and development stage. Software setup, controller programming, hardware integration and operating instructions will be added after the prototype and control system are developed and tested.
+The project is currently in the design and development stage. Controller programming, software setup, hardware integration and operating instructions will be added after implementation and testing.
+
+## Current Development Status
+
+- Project concept and problem statement prepared.
+- Three major functional modules identified.
+- Proposed hardware and software technologies selected.
+- Preliminary system design and CAD development in progress.
+- Software development and hardware integration planned.
+- Prototype testing and performance evaluation planned.
+
+## Future Scope
+
+- Improve movement and stability across different soil conditions.
+- Develop and integrate wireless control.
+- Improve weed-removal efficiency.
+- Optimize spraying uniformity and liquid usage.
+- Improve solar-assisted power management.
+- Conduct field testing and performance evaluation.
+
+## Project Information
+
+**Team Name:** Team AgroTech
+
+**Project Title:** Solar-Powered Multi-Terrain Weeder Sprayer
+
+**Project Category:** Agricultural Robotics
+
+**Project Type:** Semi-Automated Agricultural Robot
+
+**Development Status:** Design and Development Stage
